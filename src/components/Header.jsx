@@ -29,14 +29,17 @@ const Header = () => {
                className="w-full h-full object-cover" 
              /> 
           </div>
-          <div className="flex flex-col justify-center max-w-[240px] border-l border-stone-300/80 pl-3">
-            <span className="block text-lg font-black tracking-wider text-stone-950 leading-none mb-1 font-serif">
-              MUNZUR VAKFI
-            </span>
-            <span className="block text-[10px] font-medium text-[#b89b5e] leading-tight tracking-wide font-sans max-w-[200px]">
-              Kültürel ve Doğal Mirası Koruma Vakfı
-            </span>
-          </div>
+      <div className="flex flex-col justify-center max-w-[190px] sm:max-w-[260px] md:max-w-[340px] border-l border-stone-300/80 pl-3">
+        {/* Mobilde Sadece Bu Görünür (Küçük Ekranlar İçin) */}
+        <span className="block sm:hidden text-base font-serif font-black tracking-wide text-stone-950 leading-tight">
+          Munzur Vakfı
+        </span>
+
+        {/* Tablet ve Masaüstünde Tam İsim Görünür */}
+        <span className="hidden sm:block text-xs md:text-base font-serif font-bold tracking-wide text-stone-950 leading-tight">
+          Munzur Kültürel ve Doğal Mirası Koruma Vakfı
+        </span>
+      </div>
         </Link>
         {/* MASAÜSTÜ NAVİGASYON */}
         <nav className="hidden md:flex items-center space-x-6 text-sm font-semibold text-stone-700 h-full">

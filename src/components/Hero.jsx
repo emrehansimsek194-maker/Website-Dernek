@@ -36,7 +36,7 @@ const Hero = () => {
 
           {/* Alt Açıklama Metni */}
           <p className="text-stone-300 text-sm md:text-base max-w-2xl leading-relaxed font-sans font-normal tracking-wide">
-            Tunceli/Dersim havzasının benzersiz doğal zenginliklerini, kutsal sayılan 
+            Tunceli/Munzur havzasının benzersiz doğal zenginliklerini, kutsal sayılan 
             pınarlarını ve biyolojik çeşitliliğini bilim, hukuk ve toplumsal bilinç temelinde 
             koruyoruz.
           </p>
